@@ -1,0 +1,5 @@
+[functions.classboard-mcp]
+verify_jwt = false
+
+[functions.classboard-ai]
+verify_jwt = false
